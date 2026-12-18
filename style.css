@@ -1,0 +1,159 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 64px 20px;
+    background: #f1f5f4;
+    color: #24352e;
+    font-family: Arial, sans-serif;
+}
+
+.todo-app {
+    max-width: 620px;
+    margin: 0 auto;
+    padding: 32px;
+    background: white;
+    border: 1px solid #e1e8e4;
+    border-radius: 20px;
+    box-shadow: 0 16px 40px rgba(33, 61, 49, 0.08);
+}
+
+header h1 {
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+header p {
+    margin-bottom: 28px;
+    color: #64756b;
+}
+
+#task-form {
+    display: flex;
+    gap: 10px;
+}
+
+#task-input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px 14px;
+    border: 1px solid #cdd9d2;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+button {
+    font-size: 14px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+}
+
+.add-btn {
+    padding: 13px 19px;
+    background: #24664c;
+    color: white;
+    font-weight: bold;
+}
+
+.add-btn:hover {
+    background: #194c38;
+}
+
+.task-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 24px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e5ebe7;
+    color: #64756b;
+    font-size: 14px;
+}
+
+#clear-completed {
+    padding: 6px;
+    color: #24664c;
+    background: transparent;
+    font-weight: bold;
+}
+
+#clear-completed:hover {
+    text-decoration: underline;
+}
+
+#task-list {
+    list-style: none;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid #e5ebe7;
+}
+
+.task-check {
+    width: 19px;
+    height: 19px;
+    accent-color: #24664c;
+    cursor: pointer;
+}
+
+.task-text {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.completed .task-text {
+    text-decoration: line-through;
+    color: #748279;
+}
+
+.edit-btn {
+    padding: 7px 10px;
+    background: #e8f2ed;
+    color: #24664c;
+}
+
+.delete-btn {
+    padding: 7px 10px;
+    background: #fcebea;
+    color: #a82b28;
+}
+
+.edit-btn:hover,
+.delete-btn:hover {
+    filter: brightness(0.95);
+}
+
+#empty-message {
+    text-align: center;
+    color: #64756b;
+    margin: 35px 0 16px;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 24px 12px;
+    }
+
+    .todo-app {
+        padding: 20px;
+    }
+
+    #task-form {
+        flex-direction: column;
+    }
+
+    .task-item {
+        flex-wrap: wrap;
+    }
+}

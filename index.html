@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="todo-app">
+
+        <header>
+            <h1>My To-Do List</h1>
+            <p>Make a little progress every day.</p>
+        </header>
+
+        <form id="task-form">
+            <input 
+                type="text" 
+                id="task-input" 
+                placeholder="Enter a new task..."
+                aria-label="New task"
+                autocomplete="off"
+            >
+            <button type="submit" class="add-btn">
+                Add Task
+            </button>
+        </form>
+
+        <div class="task-toolbar">
+            <p id="task-count">0 tasks left</p>
+
+            <button type="button" id="clear-completed">
+                Clear Completed
+            </button>
+        </div>
+
+        <ul id="task-list"></ul>
+
+        <p id="empty-message">
+            No tasks yet. Add your first task!
+        </p>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
